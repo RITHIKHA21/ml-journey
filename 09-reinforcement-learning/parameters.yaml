@@ -1,0 +1,11 @@
+flappybirdv0:
+  env_name:FlappyBird-v0# the name in the agent.py file exact gymnasium env name
+  epsilon_init:1
+  epsilon_decay:0.995
+  epsilon_min:0.05
+  replay_memory_size:100000
+  mini_batch_size:32
+  network_sync_rate:32
+  alpha:0.001
+  gamma:0.99
+  reward_threshold:1000
